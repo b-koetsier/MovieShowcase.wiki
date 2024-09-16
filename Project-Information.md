@@ -1,6 +1,6 @@
 ## About the Project
 ### What
-A proof-of-concept to show movie data fetched from a publicly available API on a single-page narrowcasting app, it allows the user to query movies based on a Title and/or Year of release and show these on a page that loops through them in a carousel-fashion
+This assignment is a proof-of-concept to show movie data fetched from a publicly available API on a single-page narrowcasting app, it allows the user to query movies based on a Title and/or Year of release and show these on a page that loops through them in a carousel-fashion
 
 ### Why
 As assigned, I'm making this POC as a way to test my skills based on a few criteria.
